@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.m_amr7.najda",
+        "sha256_cert_fingerprints": ["A2:14:B0:2C:79:09:57:84:44:2A:1B:94:21:30:D8:36:38:85:D0:D9:54:C3:E4:A6:D3:5A:76:E2:6F:99:FC:C3"]
+      }
+    }]
